@@ -7,7 +7,14 @@ const SRC = path.join(ROOT, 'src');
 const ASSETS_SRC = path.join(ROOT, 'assets');
 const DIST = path.join(ROOT, 'dist');
 
-const template = fs.readFileSync(path.join(SRC, 'template.html'), 'utf-8');
+// Page templates, by path under src/. A route may name its own with `template`
+// (e.g. Zafa's pages carry Zafa's header); otherwise it gets GoalPlate's.
+const DEFAULT_TEMPLATE = 'template.html';
+const templates = new Map();
+function loadTemplate(name) {
+  if (!templates.has(name)) templates.set(name, fs.readFileSync(path.join(SRC, name), 'utf-8'));
+  return templates.get(name);
+}
 const inlineCss = fs.readFileSync(path.join(ASSETS_SRC, 'styles.css'), 'utf-8');
 
 const routes = [
@@ -21,7 +28,20 @@ const routes = [
   // (the "Delete account URL" shown on the Play store listing).
   { md: 'delete-account/index.md', out: 'delete-account/index.html',    title: 'Delete Your Account &mdash; GoalPlate' },
   { md: 'delete-account/es.md',    out: 'delete-account/es/index.html', title: 'Eliminar tu cuenta &mdash; GoalPlate' },
+  // Zafa (a separate game by the same developer): its own header, English
+  // controlling + Spanish courtesy translations. `alt` is the same page in the
+  // other language, for the language switch.
+  { md: 'zafa/privacy/index.md', out: 'zafa/privacy/index.html',    title: 'Privacy Policy &mdash; Zafa',          template: 'zafa/template.html', lang: 'en', alt: 'zafa/privacy/es/index.html' },
+  { md: 'zafa/privacy/es.md',    out: 'zafa/privacy/es/index.html', title: 'Política de privacidad &mdash; Zafa', template: 'zafa/template.html', lang: 'es', alt: 'zafa/privacy/index.html' },
+  { md: 'zafa/support/index.md', out: 'zafa/support/index.html',    title: 'Support &mdash; Zafa',                 template: 'zafa/template.html', lang: 'en', alt: 'zafa/support/es/index.html' },
+  { md: 'zafa/support/es.md',    out: 'zafa/support/es/index.html', title: 'Soporte &mdash; Zafa',                 template: 'zafa/template.html', lang: 'es', alt: 'zafa/support/index.html' },
 ];
+
+// Navigation labels for templates that switch language (Zafa's).
+const NAV_LABELS = {
+  en: { privacy: 'Privacy', support: 'Support', altLang: 'Español', altCode: 'es' },
+  es: { privacy: 'Privacidad', support: 'Soporte', altLang: 'English', altCode: 'en' },
+};
 
 marked.setOptions({ gfm: true, breaks: false });
 
@@ -61,16 +81,33 @@ for (const route of routes) {
   // Rewrite intra-site absolute hrefs that appear inside markdown body
   // (e.g. [Privacy Policy](/privacy)) to the same depth-aware relative
   // paths used by the template's nav.
+  const lang = route.lang || 'en';
+  const labels = NAV_LABELS[lang];
+  // Zafa's pages are served without a trailing slash (/zafa/privacy), where
+  // relative links would resolve one level too high: they use clean absolute
+  // paths instead (the markdown bodies already link with absolute paths).
+  const zafaPrivacy = lang === 'es' ? '/zafa/privacy/es' : '/zafa/privacy';
+  const zafaSupport = lang === 'es' ? '/zafa/support/es' : '/zafa/support';
+  const altLang = route.alt ? '/' + route.alt.replace(/\/index\.html$/, '') : '';
+
   content = content
     .replace(/href="\/privacy"/g, `href="${privacyRel}"`)
     .replace(/href="\/terms"/g, `href="${termsRel}"`);
 
-  const html = template
+  const html = loadTemplate(route.template || DEFAULT_TEMPLATE)
     .replaceAll('{{TITLE}}', route.title)
     .replaceAll('{{INLINE_CSS}}', inlineCss)
     .replaceAll('{{HOME}}', homeRel)
     .replaceAll('{{PRIVACY}}', privacyRel)
     .replaceAll('{{TERMS}}', termsRel)
+    .replaceAll('{{LANG}}', lang)
+    .replaceAll('{{ZAFA_PRIVACY_LANG}}', zafaPrivacy)
+    .replaceAll('{{ZAFA_SUPPORT_LANG}}', zafaSupport)
+    .replaceAll('{{ALT_LANG}}', altLang)
+    .replaceAll('{{ALT_LANG_CODE}}', labels.altCode)
+    .replaceAll('{{T_PRIVACY}}', labels.privacy)
+    .replaceAll('{{T_SUPPORT}}', labels.support)
+    .replaceAll('{{T_ALT_LANG}}', labels.altLang)
     .replaceAll('{{CONTENT}}', content);
   const outPath = path.join(DIST, route.out);
   fs.mkdirSync(path.dirname(outPath), { recursive: true });

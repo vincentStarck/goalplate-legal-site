@@ -15,6 +15,10 @@
     { "route": "/privacy/es", "rewrite": "/privacy/es/index.html" },
     { "route": "/terms/es", "rewrite": "/terms/es/index.html" },
     { "route": "/delete-account", "rewrite": "/delete-account/index.html" },
-    { "route": "/delete-account/es", "rewrite": "/delete-account/es/index.html" }
+    { "route": "/delete-account/es", "rewrite": "/delete-account/es/index.html" },
+    { "route": "/zafa/privacy", "rewrite": "/zafa/privacy/index.html" },
+    { "route": "/zafa/privacy/es", "rewrite": "/zafa/privacy/es/index.html" },
+    { "route": "/zafa/support", "rewrite": "/zafa/support/index.html" },
+    { "route": "/zafa/support/es", "rewrite": "/zafa/support/es/index.html" }
   ]
 }

@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="{{LANG}}">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="robots" content="index, follow">
+  <title>{{TITLE}}</title>
+  <style>{{INLINE_CSS}}</style>
+</head>
+<body>
+  <header class="site-header">
+    <a href="{{ZAFA_SUPPORT_LANG}}" class="brand">Zafa</a>
+    <nav class="site-nav">
+      <a href="{{ZAFA_PRIVACY_LANG}}">{{T_PRIVACY}}</a>
+      <a href="{{ZAFA_SUPPORT_LANG}}">{{T_SUPPORT}}</a>
+      <a href="{{ALT_LANG}}" hreflang="{{ALT_LANG_CODE}}" lang="{{ALT_LANG_CODE}}">{{T_ALT_LANG}}</a>
+    </nav>
+  </header>
+  <main class="content">
+    {{CONTENT}}
+  </main>
+  <footer class="site-footer">
+    <p>&copy; <span id="year">2026</span> Zafa &middot; <a href="{{ZAFA_PRIVACY_LANG}}">{{T_PRIVACY}}</a> &middot; <a href="{{ZAFA_SUPPORT_LANG}}">{{T_SUPPORT}}</a></p>
+  </footer>
+  <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+</body>
+</html>

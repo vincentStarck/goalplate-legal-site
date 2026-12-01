@@ -115,4 +115,9 @@ for (const route of routes) {
   console.log(`built: ${route.out}`);
 }
 
+// app-ads.txt must sit at the domain root: ad networks (AdMob, for Zafa)
+// crawl https://goalplate.app/app-ads.txt to verify the authorized sellers.
+fs.copyFileSync(path.join(SRC, 'app-ads.txt'), path.join(DIST, 'app-ads.txt'));
+console.log('copied: app-ads.txt');
+
 console.log(`\nDone. ${routes.length} pages rendered to ${path.relative(ROOT, DIST)}/`);

@@ -35,9 +35,14 @@ const routes = [
   { md: 'zafa/privacy/es.md',    out: 'zafa/privacy/es/index.html', title: 'Política de privacidad &mdash; Zafa', template: 'zafa/template.html', lang: 'es', alt: 'zafa/privacy/index.html' },
   { md: 'zafa/support/index.md', out: 'zafa/support/index.html',    title: 'Support &mdash; Zafa',                 template: 'zafa/template.html', lang: 'en', alt: 'zafa/support/es/index.html' },
   { md: 'zafa/support/es.md',    out: 'zafa/support/es/index.html', title: 'Soporte &mdash; Zafa',                 template: 'zafa/template.html', lang: 'es', alt: 'zafa/support/index.html' },
+  // Bastazo (another game by the same developer), same structure as Zafa.
+  { md: 'bastazo/privacy/index.md', out: 'bastazo/privacy/index.html',    title: 'Privacy Policy &mdash; Bastazo',          template: 'bastazo/template.html', lang: 'en', alt: 'bastazo/privacy/es/index.html' },
+  { md: 'bastazo/privacy/es.md',    out: 'bastazo/privacy/es/index.html', title: 'Política de privacidad &mdash; Bastazo', template: 'bastazo/template.html', lang: 'es', alt: 'bastazo/privacy/index.html' },
+  { md: 'bastazo/support/index.md', out: 'bastazo/support/index.html',    title: 'Support &mdash; Bastazo',                 template: 'bastazo/template.html', lang: 'en', alt: 'bastazo/support/es/index.html' },
+  { md: 'bastazo/support/es.md',    out: 'bastazo/support/es/index.html', title: 'Soporte &mdash; Bastazo',                 template: 'bastazo/template.html', lang: 'es', alt: 'bastazo/support/index.html' },
 ];
 
-// Navigation labels for templates that switch language (Zafa's).
+// Navigation labels for templates that switch language (the games': Zafa, Bastazo).
 const NAV_LABELS = {
   en: { privacy: 'Privacy', support: 'Support', altLang: 'Español', altCode: 'es' },
   es: { privacy: 'Privacidad', support: 'Soporte', altLang: 'English', altCode: 'en' },
@@ -89,6 +94,10 @@ for (const route of routes) {
   const zafaPrivacy = lang === 'es' ? '/zafa/privacy/es' : '/zafa/privacy';
   const zafaSupport = lang === 'es' ? '/zafa/support/es' : '/zafa/support';
   const altLang = route.alt ? '/' + route.alt.replace(/\/index\.html$/, '') : '';
+  // The same clean paths for any game's template ({{APP_*}}): the game is the route's first folder.
+  const app = route.md.split('/')[0];
+  const appPrivacy = lang === 'es' ? `/${app}/privacy/es` : `/${app}/privacy`;
+  const appSupport = lang === 'es' ? `/${app}/support/es` : `/${app}/support`;
 
   content = content
     .replace(/href="\/privacy"/g, `href="${privacyRel}"`)
@@ -103,6 +112,8 @@ for (const route of routes) {
     .replaceAll('{{LANG}}', lang)
     .replaceAll('{{ZAFA_PRIVACY_LANG}}', zafaPrivacy)
     .replaceAll('{{ZAFA_SUPPORT_LANG}}', zafaSupport)
+    .replaceAll('{{APP_PRIVACY_LANG}}', appPrivacy)
+    .replaceAll('{{APP_SUPPORT_LANG}}', appSupport)
     .replaceAll('{{ALT_LANG}}', altLang)
     .replaceAll('{{ALT_LANG_CODE}}', labels.altCode)
     .replaceAll('{{T_PRIVACY}}', labels.privacy)

@@ -19,6 +19,10 @@
     { "route": "/zafa/privacy", "rewrite": "/zafa/privacy/index.html" },
     { "route": "/zafa/privacy/es", "rewrite": "/zafa/privacy/es/index.html" },
     { "route": "/zafa/support", "rewrite": "/zafa/support/index.html" },
-    { "route": "/zafa/support/es", "rewrite": "/zafa/support/es/index.html" }
+    { "route": "/zafa/support/es", "rewrite": "/zafa/support/es/index.html" },
+    { "route": "/bastazo/privacy", "rewrite": "/bastazo/privacy/index.html" },
+    { "route": "/bastazo/privacy/es", "rewrite": "/bastazo/privacy/es/index.html" },
+    { "route": "/bastazo/support", "rewrite": "/bastazo/support/index.html" },
+    { "route": "/bastazo/support/es", "rewrite": "/bastazo/support/es/index.html" }
   ]
 }

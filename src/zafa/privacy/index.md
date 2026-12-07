@@ -1,6 +1,6 @@
 # Zafa Privacy Policy
 
-**Last updated:** November 28, 2026
+**Last updated:** December 6, 2026
 
 **Controller:** Eric Vicente Zepeda Juarez, an individual developer ("we"). Contact: [vincent.starck@gmail.com](mailto:vincent.starck@gmail.com).
 
@@ -8,7 +8,18 @@ Zafa is an arrow puzzle game for iOS and Android. This policy explains which dat
 
 ## Data we process
 
-None. Zafa has no accounts and no server of its own. Your progress (level, stars, streak, settings and the daily challenge in progress) is stored **only on your device** and is deleted when you uninstall the app. When you share a result, you choose which app and which people receive the text.
+**On your device.** Zafa has no accounts. Your progress (level, stars, best times, streak, settings and the daily challenge in progress) is stored on your device and is deleted when you uninstall the app. When you share a result, you choose which app and which people receive the text.
+
+**Leaderboard (optional).** Nothing is sent to our server unless you choose to join the leaderboard. If you join, we store on our server:
+
+- a random identifier created by the app for your device (it is not your name, email, phone number or advertising identifier),
+- the nickname you choose, which other players can see,
+- your daily challenge results (date, time, mistakes and the moves you played, used to check that the result is genuine), which are kept as a history of past days,
+- your total stars and the level you have reached.
+
+We use this data only to show the leaderboards and to keep them fair. We do not use it for advertising and do not sell or share it. Your IP address is used momentarily to limit abuse and is not stored with your results. The server is rented from Hetzner Online GmbH and is reached through the network of Cloudflare, Inc., which act as our service providers.
+
+**Keeping and deleting.** Leaderboard data is kept until you delete it. You can delete it at any time from the leaderboard screen in the app ("Delete my data"): your identifier, nickname and all your results are removed from the server immediately. Backup copies are overwritten within 14 days. Uninstalling the app does not delete what is on the server, so use that button first, or write to us.
 
 ## Advertising (Google AdMob)
 
@@ -31,7 +42,7 @@ Zafa is not directed at children under 13 and does not knowingly collect data fr
 
 ## Your rights
 
-Since we keep no data about you, there is nothing for us to provide, correct or delete. For data processed by Google, see its policy or [myaccount.google.com](https://myaccount.google.com). Questions: [vincent.starck@gmail.com](mailto:vincent.starck@gmail.com). If you are in the EU, you may lodge a complaint with your data protection authority.
+If you have not joined the leaderboard, we keep no data about you. If you have, you can see your nickname and results in the app, change the nickname, and delete everything with "Delete my data"; you can also ask us by email to access, correct or delete it. For data processed by Google, see its policy or [myaccount.google.com](https://myaccount.google.com). Questions: [vincent.starck@gmail.com](mailto:vincent.starck@gmail.com). If you are in the EU, you may lodge a complaint with your data protection authority.
 
 ## Changes
 

@@ -2,7 +2,7 @@
 
 > **Traducción de cortesía.** Esta es una traducción al español proporcionada únicamente para tu comodidad. La versión en inglés es la versión legalmente vinculante; en caso de cualquier conflicto o discrepancia entre esta traducción y el original en inglés, prevalece la versión en inglés. Puedes consultar la versión en inglés en [goalplate.app/zafa/privacy](/zafa/privacy).
 
-**Última actualización:** 28 de noviembre de 2026
+**Última actualización:** 6 de diciembre de 2026
 
 **Responsable:** Eric Vicente Zepeda Juarez, desarrollador independiente ("nosotros"). Contacto: [vincent.starck@gmail.com](mailto:vincent.starck@gmail.com).
 
@@ -10,7 +10,18 @@ Zafa es un juego de puzzle de flechas para iOS y Android. Esta política explica
 
 ## Datos que tratamos nosotros
 
-Ninguno. Zafa no tiene cuentas ni servidor propio. Tu progreso (nivel, estrellas, racha, ajustes y el reto diario en curso) se guarda **solo en tu dispositivo** y se borra al desinstalar la app. Cuando compartes un resultado, eres tú quien elige con qué aplicación y a quién se envía el texto.
+**En tu dispositivo.** Zafa no tiene cuentas. Tu progreso (nivel, estrellas, mejores tiempos, racha, ajustes y el reto diario en curso) se guarda en tu dispositivo y se borra al desinstalar la app. Cuando compartes un resultado, eres tú quien elige con qué aplicación y a quién se envía el texto.
+
+**Clasificación (opcional).** No se envía nada a nuestro servidor salvo que decidas unirte a la clasificación. Si te unes, guardamos en nuestro servidor:
+
+- un identificador aleatorio que la app crea para tu dispositivo (no es tu nombre, correo, teléfono ni identificador de publicidad),
+- el apodo que elijas, que los demás jugadores pueden ver,
+- tus resultados del reto diario (fecha, tiempo, errores y las jugadas que hiciste, que sirven para comprobar que el resultado es auténtico), que se conservan como historial de días anteriores,
+- tu total de estrellas y el nivel al que has llegado.
+
+Usamos estos datos solo para mostrar las clasificaciones y mantenerlas justas. No los usamos para publicidad ni los vendemos o compartimos. Tu dirección IP se usa un momento para limitar abusos y no se guarda con tus resultados. El servidor se alquila a Hetzner Online GmbH y se accede a él a través de la red de Cloudflare, Inc., que actúan como nuestros proveedores de servicio.
+
+**Conservación y borrado.** Los datos de la clasificación se conservan hasta que los borres. Puedes borrarlos en cualquier momento desde la pantalla de clasificación de la app ("Borrar mis datos"): tu identificador, tu apodo y todos tus resultados se eliminan del servidor de inmediato. Las copias de seguridad se sobrescriben en un máximo de 14 días. Desinstalar la app no borra lo que hay en el servidor, así que usa antes ese botón o escríbenos.
 
 ## Publicidad (Google AdMob)
 
@@ -33,7 +44,7 @@ Zafa no está dirigida a menores de 13 años y no recoge a sabiendas datos de me
 
 ## Tus derechos
 
-Como no guardamos datos tuyos, no tenemos nada que darte, corregir o borrar. Para los datos que trata Google, consulta su política o usa [myaccount.google.com](https://myaccount.google.com). Para cualquier duda: [vincent.starck@gmail.com](mailto:vincent.starck@gmail.com). Si estás en la UE, puedes reclamar ante tu autoridad de protección de datos.
+Si no te has unido a la clasificación, no guardamos datos tuyos. Si te has unido, puedes ver tu apodo y tus resultados en la app, cambiar el apodo y borrarlo todo con "Borrar mis datos"; también puedes pedirnos por correo acceder a ellos, corregirlos o borrarlos. Para los datos que trata Google, consulta su política o usa [myaccount.google.com](https://myaccount.google.com). Para cualquier duda: [vincent.starck@gmail.com](mailto:vincent.starck@gmail.com). Si estás en la UE, puedes reclamar ante tu autoridad de protección de datos.
 
 ## Cambios
 

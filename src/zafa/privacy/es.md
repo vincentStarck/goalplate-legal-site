@@ -2,7 +2,7 @@
 
 > **Traducción de cortesía.** Esta es una traducción al español proporcionada únicamente para tu comodidad. La versión en inglés es la versión legalmente vinculante; en caso de cualquier conflicto o discrepancia entre esta traducción y el original en inglés, prevalece la versión en inglés. Puedes consultar la versión en inglés en [goalplate.app/zafa/privacy](/zafa/privacy).
 
-**Última actualización:** 6 de diciembre de 2026
+**Última actualización:** 14 de diciembre de 2026
 
 **Responsable:** Eric Vicente Zepeda Juarez, desarrollador independiente ("nosotros"). Contacto: [vincent.starck@gmail.com](mailto:vincent.starck@gmail.com).
 
@@ -12,7 +12,9 @@ Zafa es un juego de puzzle de flechas para iOS y Android. Esta política explica
 
 **En tu dispositivo.** Zafa no tiene cuentas. Tu progreso (nivel, estrellas, mejores tiempos, racha, ajustes y el reto diario en curso) se guarda en tu dispositivo y se borra al desinstalar la app. Cuando compartes un resultado, eres tú quien elige con qué aplicación y a quién se envía el texto.
 
-**Clasificación (opcional).** No se envía nada a nuestro servidor salvo que decidas unirte a la clasificación. Si te unes, guardamos en nuestro servidor:
+**Ajustes del juego.** Al abrirse, la app descarga de nuestro servidor un pequeño archivo de ajustes (por ejemplo, cada cuánto pueden aparecer anuncios). La petición es igual para todos los jugadores: no lleva ningún identificador ni nada sobre ti o tu progreso, y no guardamos nada de ella. Como en cualquier conexión a internet, tu dirección IP se usa un momento para limitar abusos.
+
+**Clasificación (opcional).** No se envía nada sobre ti ni sobre tu partida a nuestro servidor salvo que decidas unirte a la clasificación. Si te unes, guardamos en nuestro servidor:
 
 - un identificador aleatorio que la app crea para tu dispositivo (no es tu nombre, correo, teléfono ni identificador de publicidad),
 - el apodo que elijas, que los demás jugadores pueden ver,

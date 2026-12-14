@@ -1,6 +1,6 @@
 # Zafa Privacy Policy
 
-**Last updated:** December 6, 2026
+**Last updated:** December 14, 2026
 
 **Controller:** Eric Vicente Zepeda Juarez, an individual developer ("we"). Contact: [vincent.starck@gmail.com](mailto:vincent.starck@gmail.com).
 
@@ -10,7 +10,9 @@ Zafa is an arrow puzzle game for iOS and Android. This policy explains which dat
 
 **On your device.** Zafa has no accounts. Your progress (level, stars, best times, streak, settings and the daily challenge in progress) is stored on your device and is deleted when you uninstall the app. When you share a result, you choose which app and which people receive the text.
 
-**Leaderboard (optional).** Nothing is sent to our server unless you choose to join the leaderboard. If you join, we store on our server:
+**Game settings.** When the app starts, it downloads a small settings file from our server (for example, how often ads may appear). The request is the same for every player: it carries no identifier and nothing about you or your progress, and we store nothing from it. As with any internet connection, your IP address is used momentarily to limit abuse.
+
+**Leaderboard (optional).** Nothing about you or your game is sent to our server unless you choose to join the leaderboard. If you join, we store on our server:
 
 - a random identifier created by the app for your device (it is not your name, email, phone number or advertising identifier),
 - the nickname you choose, which other players can see,

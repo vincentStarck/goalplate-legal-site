@@ -1,6 +1,6 @@
 # Bastazo Privacy Policy
 
-**Last updated:** December 1, 2026
+**Last updated:** December 16, 2026
 
 **Controller:** Eric Vicente Zepeda Juarez, an individual developer ("we"). Contact: [vincent.starck@gmail.com](mailto:vincent.starck@gmail.com).
 
@@ -23,9 +23,13 @@ The other players in the room see your name, your answers and how the votes went
 
 **IP address.** The server uses your IP address in memory to limit the number of connections and of failed attempts to join a room from one address, to protect the service from abuse. It is not stored in logs. Traffic reaches the server through Cloudflare, which acts as our network provider.
 
+**Ad settings.** When the app opens, and again from time to time while you use it, it reads the current ad settings from our server, such as how often ads may appear. The app adds nothing about you to this request: no name, room, identifier or game data. Like any internet connection, it carries technical data (the IP address and the type of device or browser), which our server does not record.
+
 ## Data stored on your device
 
 Your display name, the room you are in (so you can reconnect) and your interface language are stored only on your device and are deleted when you uninstall the app (or clear the browser's site data).
+
+The app (not the web version) also stores on your device the number of games you have finished, in total and since the last ad, the code of the room of the last finished game (so it is not counted twice), the time the last ad was shown, the last ad settings read from our server and the last state of Google's consent (whether ads may be shown and whether the "Privacy options" button is needed). They are used to space out ads and to keep your consent choice in effect if Google's consent service cannot be reached for a while; we only use that saved state for up to 30 days. They never leave your device and are deleted when you uninstall the app.
 
 ## Camera
 

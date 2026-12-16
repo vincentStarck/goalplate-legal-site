@@ -2,7 +2,7 @@
 
 > **Traducción de cortesía.** Esta es una traducción al español proporcionada únicamente para tu comodidad. La versión en inglés es la versión legalmente vinculante; en caso de cualquier conflicto o discrepancia entre esta traducción y el original en inglés, prevalece la versión en inglés. Puedes consultar la versión en inglés en [goalplate.app/bastazo/privacy](/bastazo/privacy).
 
-**Última actualización:** 1 de diciembre de 2026
+**Última actualización:** 16 de diciembre de 2026
 
 **Responsable:** Eric Vicente Zepeda Juarez, desarrollador independiente ("nosotros"). Contacto: [vincent.starck@gmail.com](mailto:vincent.starck@gmail.com).
 
@@ -25,9 +25,13 @@ Los demás jugadores de la sala ven tu nombre, tus respuestas y cómo quedaron l
 
 **Dirección IP.** El servidor usa tu dirección IP en memoria para limitar el número de conexiones y de intentos fallidos de entrar a una sala desde una misma dirección, y así proteger el servicio de abusos. No se guarda en registros. El tráfico llega al servidor a través de Cloudflare, que actúa como nuestro proveedor de red.
 
+**Configuración de anuncios.** Al abrirse, y de nuevo cada cierto tiempo mientras la usas, la app lee de nuestro servidor la configuración de anuncios vigente, por ejemplo cada cuánto pueden aparecer. La app no añade nada sobre ti a esta consulta: ni nombre, ni sala, ni identificadores, ni datos de la partida. Como cualquier conexión a internet, lleva datos técnicos (la dirección IP y el tipo de dispositivo o navegador), que nuestro servidor no registra.
+
 ## Datos guardados en tu dispositivo
 
 Tu nombre, la sala en la que estás (para que puedas volver a conectarte) y el idioma de la interfaz se guardan solo en tu dispositivo y se borran al desinstalar la app (o al borrar los datos del sitio en el navegador).
+
+La app (no la versión web) guarda además en tu dispositivo el número de partidas que has terminado, en total y desde el último anuncio, el código de la sala de la última partida terminada (para no contarla dos veces), la hora del último anuncio, la última configuración de anuncios leída de nuestro servidor y el último estado del consentimiento de Google (si se pueden mostrar anuncios y si hace falta el botón «Opciones de privacidad»). Sirven para espaciar los anuncios y para que tu elección de consentimiento siga vigente si el servicio de consentimiento de Google no responde durante un tiempo; ese estado guardado solo lo usamos hasta 30 días. Nunca salen de tu dispositivo y se borran al desinstalar la app.
 
 ## Cámara
 
